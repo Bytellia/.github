@@ -6,7 +6,7 @@
 
 **Byte by byte, building big.**
 
-Software company based in Bhakkar, Pakistan — building web, mobile and AI products, and providing software services to clients.
+Software company based in Pakistan — building web, mobile and AI products, and providing software services to clients.
 
 [bytellia.com](https://bytellia.com) · [hello@bytellia.com](mailto:hello@bytellia.com) · [Instagram](https://instagram.com/bytelliahq) · [Threads](https://threads.net/@bytelliahq) · [X](https://x.com/bytelliahq) · [YouTube](https://youtube.com/@bytelliahq)
 
@@ -34,7 +34,7 @@ Starting plans and a free 45-minute consultation: [bytellia.com/services](https:
 
 ## Team
 
-Four co-founders, building in public from Pakistan.
+A small team, building in public from Pakistan.
 
 | Name | Role |
 | --- | --- |
