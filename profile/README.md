@@ -1,3 +1,3 @@
 ## Hi there 👋
-![Organization Banner](../banner.png)
+![Organization Banner](../github-banner.png)
 
