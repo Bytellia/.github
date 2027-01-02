@@ -6,9 +6,12 @@
 
 **Byte by byte, building big.**
 
-Software company based in Pakistan — building web, mobile and AI products, and providing software services to clients.
+Software company based in Bhakkar, Pakistan — building web, mobile and AI products,
+and providing software services to clients.
 
-[bytellia.com](https://bytellia.com) · [hello@bytellia.com](mailto:hello@bytellia.com) · [Instagram](https://instagram.com/bytelliahq) · [Threads](https://threads.net/@bytelliahq) · [X](https://x.com/bytelliahq) · [YouTube](https://youtube.com/@bytelliahq)
+[bytellia.com](https://bytellia.com) · [hello@bytellia.com](mailto:hello@bytellia.com) ·
+[Instagram](https://instagram.com/bytelliahq) · [Threads](https://threads.net/@bytelliahq) ·
+[X](https://x.com/bytelliahq) · [YouTube](https://youtube.com/@bytelliahq)
 
 </div>
 
@@ -30,7 +33,8 @@ Software company based in Pakistan — building web, mobile and AI products, and
 - **AI products** — AI features and tools for real workflows
 - **Branding** — identity, logos and brand guidelines
 
-Starting plans and a free 45-minute consultation: [bytellia.com/services](https://bytellia.com/services) · [bytellia.com/contact](https://bytellia.com/contact)
+Starting plans and a free 45-minute consultation: [bytellia.com/services](https://bytellia.com/services) ·
+[bytellia.com/contact](https://bytellia.com/contact)
 
 ## Team
 
@@ -38,19 +42,21 @@ A small team, building in public from Pakistan.
 
 | Name | Role |
 | --- | --- |
-| Abdul Rasheed Talal | Co-founder & CEO |
+| Abdul Rasheed Talal | Founder & CEO |
 | Ali Raza | Co-founder |
 | Muhammad Imran | Co-founder |
 | Abdul Saboor | Co-founder |
+| Daniyal Mustafa | Co-founder · Frontend Designer |
 
 More about the team: [bytellia.com/team](https://bytellia.com/team)
 
 ## Stack we work with
 
-TypeScript · React · Next.js · Astro · Node.js · Express · Python · Django · PostgreSQL · SQL · Docker · Cloudflare
+TypeScript · React · Next.js · Astro · Node.js · Express · Python · Django ·
+PostgreSQL · SQL · Docker · Cloudflare
 
 ## Contact
 
 - Email: [hello@bytellia.com](mailto:hello@bytellia.com)
 - Website: [bytellia.com](https://bytellia.com)
-- Social: @bytelliahq on Instagram, Threads, X and YouTube
+- Social: [@bytelliahq](https://instagram.com/bytelliahq) on Instagram, Threads, X and YouTube
